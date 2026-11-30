@@ -193,8 +193,8 @@ export default async function OrderSuccessPage({ searchParams }: SuccessPageProp
               <div className="flex items-start gap-2">
                 <MapPin className="h-3.5 w-3.5 shrink-0 text-ink-faint mt-0.5" />
                 <div>
-                  <p><strong>Venue:</strong> CB 139, College Avenue Campus, University of Regina</p>
-                  <p className="text-ink-faint mt-0.5">📍 2155 College Ave, Regina, SK</p>
+                  <p><strong>Venue:</strong> {config.venueName}</p>
+                  <p className="text-ink-faint mt-0.5">{config.venueAddress}</p>
                 </div>
               </div>
               <p className="flex items-center gap-2">

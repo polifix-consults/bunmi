@@ -197,7 +197,7 @@ export async function POST(req: NextRequest) {
         custom_text: {
           submit: {
             message:
-              `Your ${editionLabel.toLowerCase()} purchase confirms your admission to the Book Launch & Policy Dialogue at CB 139, College Avenue Campus, University of Regina (📍 2155 College Ave, Regina, SK). Delivery is free on orders shipped to Canada and the United States.`,
+              `Your ${editionLabel.toLowerCase()} purchase confirms your admission to the Book Launch & Policy Dialogue at ${config.venueText}. Delivery is free on orders shipped to Canada and the United States.`,
           },
         },
       },

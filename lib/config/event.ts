@@ -41,10 +41,10 @@ export function getEventConfig(): EventConfig {
 
   const venueName =
     process.env.EVENT_VENUE_NAME ||
-    "CB 139, College Avenue Campus, University of Regina";
+    "The Terrace Rotunda - Innovation Saskatchewan Regina Research and Technology Park";
   const venueAddress =
     process.env.EVENT_VENUE_ADDRESS ||
-    "📍 2155 College Ave, Regina, SK";
+    "📍 10 Research Drive, Regina, SK S4S7J7";
   const venueText =
     process.env.EVENT_VENUE_TEXT ||
     `${venueName}, ${venueAddress.replace("📍 ", "")}`;

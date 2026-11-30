@@ -88,8 +88,8 @@ export function BookShowcase() {
                       Delivery is free on orders shipped to Canada and the United States.
                     </p>
                     <div className="pt-1 text-[11px] leading-relaxed text-ink-faint">
-                      <p className="font-medium text-ink">CB 139, College Avenue Campus, University of Regina</p>
-                      <p>📍 2155 College Ave, Regina, SK</p>
+                      <p className="font-medium text-ink">The Terrace Rotunda - Innovation Saskatchewan Regina Research and Technology Park</p>
+                      <p>📍 10 Research Drive, Regina, SK S4S7J7</p>
                     </div>
                   </div>
                   <button

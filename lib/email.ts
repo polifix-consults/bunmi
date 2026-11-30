@@ -37,8 +37,8 @@ export function renderOrderConfirmationHtml(order: OrderRecord): string {
   const safeEdition = escapeHtml(getBookEditionLabel(order.book_edition));
   const safeEventTitle = escapeHtml(config.title);
   const safeDate = escapeHtml(config.dateText);
-  const safeVenueName = escapeHtml(config.venueName || "CB 139, College Avenue Campus, University of Regina");
-  const safeVenueAddress = escapeHtml(config.venueAddress || "📍 2155 College Ave, Regina, SK");
+  const safeVenueName = escapeHtml(config.venueName || "The Terrace Rotunda - Innovation Saskatchewan Regina Research and Technology Park");
+  const safeVenueAddress = escapeHtml(config.venueAddress || "📍 10 Research Drive, Regina, SK S4S7J7");
   const safeSupport = escapeHtml(config.supportEmail);
   const safeDelivery = escapeHtml(config.deliveryPolicyText || "Delivery is free on orders shipped to Canada and the United States.");
   const formattedTotal = formatCurrency(order.paid_amount, order.currency);
@@ -71,7 +71,7 @@ export function renderOrderConfirmationHtml(order: OrderRecord): string {
             <td style="padding: 32px;">
               <h2 style="margin: 0 0 16px; font-size: 20px; font-weight: 700; color: #0F172A;">Thank you, ${safeName}!</h2>
               <p style="margin: 0 0 24px; font-size: 15px; line-height: 1.6; color: #475569;">
-               This pre-order confirms your attendance at the Book Launch and Policy Dialogue, taking place from 11:00 AM to 12:00 PM at CB 139, College Avenue Campus, University of Regina (📍 2155 College Ave, Regina, SK). Thank you for your support. I look forward to welcoming you for an engaging conversation on policy, innovation, and governance.
+               This pre-order confirms your attendance at the Book Launch and Policy Dialogue, taking place from 11:00 AM to 12:00 PM at ${safeVenueName} (${safeVenueAddress}). Thank you for your support. I look forward to welcoming you for an engaging conversation on policy, innovation, and governance.
               </p>
 
               <!-- Order Summary Card -->
@@ -169,8 +169,8 @@ Admission: Confirmed (Included with book purchase)
 EVENT & DELIVERY DETAILS:
 Event: ${config.title}
 Date & Time: ${config.dateText}
-Venue: CB 139, College Avenue Campus, University of Regina
-       📍 2155 College Ave, Regina, SK
+Venue: ${config.venueName}
+       ${config.venueAddress}
 
 DELIVERY & INSTRUCTIONS:
 Delivery is free on orders shipped to Canada and the United States. You may also collect your personally autographed ${edition.toLowerCase()} edition in person at the Book Launch and Policy Dialogue. Please present this confirmation email or your Order Reference (${order.order_reference}) at the registration desk upon arrival.

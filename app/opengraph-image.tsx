@@ -36,7 +36,7 @@ export default function OpengraphImage() {
               fontFamily: "system-ui, sans-serif",
             }}
           >
-            Legal & Public Policy Practitioner
+            People | Policy | Politics
           </div>
         </div>
 
@@ -83,7 +83,7 @@ export default function OpengraphImage() {
             fontFamily: "system-ui, sans-serif",
           }}
         >
-          <span>Strategic Governance · Legislation · Institutional Development</span>
+          <span>Policy, Strategic Governance, and Innovation</span>
           <span>{SITE.locations}</span>
         </div>
       </div>

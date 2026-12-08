@@ -20,7 +20,7 @@ export const SITE = {
   name: "Olubunmi Ayantunji",
   shortName: "Olubunmi Ayantunji",
   url: getSiteUrl(),
-  tagline: "Strategic Governance, Legislation",
+  tagline: "Strategic Governance and Innovation",
   description:
     "Olubunmi (Bunmi) Ayantunji is a legal practitioner by training and a public policy practitioner whose work focuses on strategic governance, legislation, and institutional development. With nearly a decade of experience in legislative governance and public policy, he brings a practical perspective to designing effective institutions and locally grounded policy solutions and innovation.",
   locale: "en_CA",

@@ -9,7 +9,7 @@ export const BOOK_EDITION_PRICES_IN_CENTS: Record<BookEdition, number> = {
 };
 
 export const BOOK_EDITION_LABELS: Record<BookEdition, string> = {
-  paperback: "Softcover",
+  paperback: "Paperback",
 };
 
 export function getBookEditionLabel(edition: BookEdition): string {

@@ -102,7 +102,7 @@ export async function POST(req: NextRequest) {
     }
     if (!isBookEdition(rawEdition)) {
       return NextResponse.json(
-        { error: "Select the Softcover edition to continue." },
+        { error: "Select the Paperback edition to continue." },
         { status: 400 }
       );
     }

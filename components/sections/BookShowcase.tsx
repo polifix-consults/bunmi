@@ -80,7 +80,7 @@ export function BookShowcase() {
                     Order Inscribed Copy
                   </h3>
                   <p className="mt-2 text-sm text-ink-soft leading-relaxed font-light">
-                    Every order reserves a personally inscribed copy (Softcover or Hardcover) and includes official admission to the Book Launch and Policy Dialogue.
+                    Every order reserves a personally inscribed Softcover copy and includes official admission to the Book Launch and Policy Dialogue.
                   </p>
 
                   <div className="mt-4 border-t border-line/60 pt-3.5 space-y-1.5 text-xs text-ink-soft">

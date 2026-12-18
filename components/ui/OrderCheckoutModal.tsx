@@ -27,7 +27,7 @@ type OrderModalProps = {
 export function OrderCheckoutModal({ isOpen, onClose }: OrderModalProps) {
   const [buyerName, setBuyerName] = useState("");
   const [buyerEmail, setBuyerEmail] = useState("");
-  const [bookEdition, setBookEdition] = useState<BookEdition>("hardcover");
+  const [bookEdition, setBookEdition] = useState<BookEdition>("paperback");
   const [quantity, setQuantity] = useState(1);
   const [loading, setLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
@@ -55,7 +55,7 @@ export function OrderCheckoutModal({ isOpen, onClose }: OrderModalProps) {
     if (isOpen) {
       setBuyerName("");
       setBuyerEmail("");
-      setBookEdition("hardcover");
+      setBookEdition("paperback");
       setQuantity(1);
       setLoading(false);
       setErrorMessage(null);
@@ -198,7 +198,7 @@ export function OrderCheckoutModal({ isOpen, onClose }: OrderModalProps) {
                   <legend className="mb-2 font-inter text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-700">
                     Choose your edition
                   </legend>
-                  <div className="grid grid-cols-2 gap-3">
+                  <div className="grid grid-cols-1 gap-3">
                     {BOOK_EDITIONS.map((edition) => {
                       const selected = bookEdition === edition;
                       const editionPrice = new Intl.NumberFormat("en-CA", {

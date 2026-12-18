@@ -14,7 +14,7 @@ type Status = "idle" | "submitting" | "success" | "error";
 type WaitlistModalProps = {
   isOpen: boolean;
   onClose: () => void;
-  defaultFormat?: "hardcover" | "ebook" | "both";
+  defaultFormat?: "softcover" | "ebook" | "both";
 };
 
 export function WaitlistModal({
